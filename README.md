@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./manish-cyber-banner.gif"
+  <img src="Neon Hacker’s Code Evolution.gif"
        width="100%"
        alt="Manish Cybersecurity and Developer Banner">
 </p>
