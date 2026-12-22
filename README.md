@@ -4,11 +4,6 @@
        alt="Manish Cybersecurity and Developer Banner">
 </p>
 
-<h1 align="center">Hey 👋, I'm Manish</h1>
-
-<h3 align="center">
-  Code 💻 | Develop 🚀 | Secure 🔐 | Innovate ⚡
-</h3>
 
 <h1 align="center">Hey 👋, I'm Manish</h1>
 
