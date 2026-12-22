@@ -2,7 +2,7 @@
 
 <h1 align="center">Hey 👋, I'm Manish</h1>
 
-<h3 align="center">💻 BCA Student | Aspiring Full Stack Developer</h3>
+<h3 align="center">💻 MCA Student | Aspiring Full Stack Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;I+Love+Coding+%F0%9F%92%BB;Always+Learning+New+Technologies;Building+My+Future+with+Code" />
@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-- 🎓 I'm currently pursuing BCA.
+- 🎓 I'm currently pursuing MCA.
 - 💻 Passionate about Coding and Technology.
 - 🌱 Currently learning Web Development.
 - 🎯 My goal is to become a professional Software Developer.
