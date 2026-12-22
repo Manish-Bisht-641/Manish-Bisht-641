@@ -1,4 +1,14 @@
+<p align="center">
+  <img src="./manish-cyber-banner.gif"
+       width="100%"
+       alt="Manish Cybersecurity and Developer Banner">
+</p>
 
+<h1 align="center">Hey 👋, I'm Manish</h1>
+
+<h3 align="center">
+  Code 💻 | Develop 🚀 | Secure 🔐 | Innovate ⚡
+</h3>
 
 <h1 align="center">Hey 👋, I'm Manish</h1>
 
